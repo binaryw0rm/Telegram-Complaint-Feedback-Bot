@@ -23,10 +23,16 @@ Fully functional | Easy to deploy | Clean code | Ready in 1 day
 
 ## Screenshots
 
-<div align="center">
-  <img src="https://i.ibb.co/0jG3vZJ/photo-2025-07-08-20-25-41.jpg" width="300" alt="Start">
-  <img src="https://i.ibb.co/4pY8wYZ/photo-2025-07-08-20-26-12.jpg" width="300" alt="Form">
-</div>
+<p align="center">
+  <table>
+    <tr>
+      <td><img src="https://github.com/binaryw0rm/Telegram-Complaint-Feedback-Bot/blob/main/client_part_1.jpg?raw=true" width="250"></td>
+      <td><img src="https://github.com/binaryw0rm/Telegram-Complaint-Feedback-Bot/blob/main/client_part_2.jpg?raw=true" width="250"></td>
+      <td><img src="https://github.com/binaryw0rm/Telegram-Complaint-Feedback-Bot/blob/main/message_for_director.jpg?raw=true" width="250"></td>
+    </tr>
+  </table>
+</p>
+
 ---
 
 ## Tech Stack
